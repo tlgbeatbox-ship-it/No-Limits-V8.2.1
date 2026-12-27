@@ -1,6 +1,6 @@
 # No Limits V8.2.1 (PC Port) Beta
 
-A free mod menu for the PC version of the game, with about 1,600 options and four animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
+A free mod menu for the PC version of the game, with about 1,600 options and five animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
 
 > **This is a free menu.** If anyone is trying to sell it, it's fake. Don't pay for it.
 
@@ -22,15 +22,16 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 
 ## What's in it
 
-- **Four animated looks:** Purp Drank, Hood Mode, Weed Mode and Christmas, each with color presets. Every part of the menu can have its own color and effect.
+- **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
+- **Menu sounds:** a soft click, pop and chime as you move around (can be switched off). Every part of the menu can have its own color and effect.
 - **Player, outfits, vehicles, weapons, world, teleport, bodyguards, build mode** and more, in a Main Menu sorted into five groups.
 - **About 59,000 of the game's animations**, including the club dances.
 - **Body shape sliders** (37 of 40 work on PC) and head size.
 - **Memory & FPS page:** shows your real frame rate and tells you when to lower your graphics settings.
 
-| Weed Mode | Hood Mode | Purp Drank | Christmas |
-|---|---|---|---|
-| ![Weed Mode](showcase/01%20Weed%20Mode.png) | ![Hood Mode](showcase/06%20Hood%20Mode.png) | ![Purp Drank](showcase/09%20Purp%20Drank.png) | ![Christmas](showcase/11%20Christmas.png) |
+| Weed Mode | Hood Mode | Purp Drank | Christmas | Vice Night |
+|---|---|---|---|---|
+| ![Weed Mode](showcase/01%20Weed%20Mode.png) | ![Hood Mode](showcase/06%20Hood%20Mode.png) | ![Purp Drank](showcase/09%20Purp%20Drank.png) | ![Christmas](showcase/11%20Christmas.png) | ![Vice Night](showcase/18%20Vice%20Night.png) |
 
 ## Good to know
 
