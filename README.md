@@ -1,6 +1,6 @@
 # No Limits V8.2.2 (PC Port) Beta
 
-A free mod menu for the PC version of the game, with about 1,600 options and five animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
+A free mod menu for the PC version of the game, with about 1,600 options and six animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
 
 > **This is a free menu.** If anyone is trying to sell it, it's fake. Don't pay for it.
 
@@ -22,7 +22,7 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 
 ## What's in it
 
-- **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night Mode and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
+- **Six animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night Mode, Christmas and Beach Mode, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
 - **Favorites:** press Square on any option and it gets a gold star and shows up in Favorites, the first row of the Main Menu.
 - **Title shakes to the radio:** hardest with your own car radio, softer when a car drives by with music, still when nothing plays.
 - **Real beat (optional):** the Beat Listener listens to your PC sound, and the title jumps and flashes a new color on the actual bass hits of the song. The installer asks if you want it; it then starts by itself and only listens while the game runs.
@@ -57,6 +57,10 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 
 - **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
+- **Beach Mode**, a sixth animated look: sunbathers under umbrellas, a sail boat, gulls, a raft drifting through the header.
+
+![Beach Mode](showcase/27%20Beach%20Mode.png)
+
 - **Vice Night Mode**, a fifth animated look, with two color presets.
 - **Idle scenes:** leave the menu alone for 15 seconds and the looks do their own thing.
 - **Menu sounds**, including a sound when you pick a look, a preset or any action.
