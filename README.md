@@ -59,6 +59,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Unlock relationship:** clears the story's lock on Jason and Lucia's relationship so it can be changed (needs the Beat Listener helper running).
 - **Crazy chaos:** everybody near you fights everybody else and the traffic goes reckless, with or without guns.
 - **Receive $100,000:** payments from Tyrone, Valentina or Interest Payment into BuckMe, never above $2,000,000.
+- **Tyrone run:** teleports you to Tyrone and drops a $100,000 stash bag to sell him.
 - **Safehouse stash:** add or remove it in steps of $100,000.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
 - **Beach Mode**, a sixth animated look: sunbathers under umbrellas, a sail boat, gulls, a raft drifting through the header.
