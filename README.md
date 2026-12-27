@@ -23,6 +23,8 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 ## What's in it
 
 - **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
+- **Favorites:** press Square on any option and it gets a gold star and shows up in Favorites, the first row of the Main Menu.
+- **Title shakes to the radio:** hardest with your own car radio, softer when a car drives by with music, still when nothing plays.
 - **Menu sounds:** a soft click, pop and chime as you move around (can be switched off). Every part of the menu can have its own color and effect.
 - **Player, outfits, vehicles, weapons, world, teleport, bodyguards, build mode** and more, in a Main Menu sorted into five groups.
 - **About 59,000 of the game's animations**, including the club dances.
