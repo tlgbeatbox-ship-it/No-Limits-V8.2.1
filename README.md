@@ -62,4 +62,10 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Menu sounds**, including a sound when you pick a look, a preset or any action.
 - **The title moves with the radio:** hardest with your own car radio, softer when a car drives by, still when the radio is off.
 - **Beat Listener (optional):** the title jumps and flashes on the real beat.
-- **Fixed:** menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
+- **16 new color effects** for any part of the menu: Neon sign, Sunset, Ocean, Gold shine, Ice, Toxic, Lava, Galaxy, Money, Candy, Kush, Chrome, Heartbeat, Glitch, Two color wave and Vice neon. On texts they run letter by letter.
+- **Weed Mode** has a green header of its own.
+- **Fixed:** stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
+
+| Color effects | | |
+|---|---|---|
+| ![Weed Mode](showcase/23%20Color%20effects%20-%20Weed%20Mode.png) | ![Purp Drank](showcase/24%20Color%20effects%20-%20Purp%20Drank.png) | ![Vice Night](showcase/25%20Color%20effects%20-%20Vice%20Night.png) |
