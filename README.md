@@ -72,6 +72,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Weed Mode** has a green header of its own.
 - **Each look has its own text color**, and Weed Mode's falling leaves are bigger and drawn as real weed leaves.
 - **Garage:** Scooter Bros (your game save) and 10 banks of 10 menu slots (menu save only).
+- **Coal roll on any car**, tyre smoke that actually shows, and food and drinks that give health back.
 - **Fixed:** the clone of yourself is no longer invisible; wingsuit glide and air dash rewritten; stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
 
 | Color effects | | |
