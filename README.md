@@ -59,6 +59,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Unlock relationship:** clears the story's lock on Jason and Lucia's relationship so it can be changed (needs the Beat Listener helper running).
 - **Crazy chaos:** everybody near you fights everybody else and the traffic goes reckless, with or without guns.
 - **Teleport to Tyrone:** save his spot once and jump back to it any time.
+- **Fill loot bag to $100,000:** puts goods in your loot bag (or makes one) so Tyrone pays $100,000 for it. The sale shows up in BuckMe as a pending payment. Press again after each sale.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
 - **Beach Mode**, a sixth animated look: sunbathers under umbrellas, a sail boat, gulls, a raft drifting through the header.
 
