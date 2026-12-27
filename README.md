@@ -1,4 +1,4 @@
-# No Limits V8.2.2 (PC Port) Beta
+# No Limits V8.2.3 (PC Port) Beta
 
 A free mod menu for the PC version of the game, with about 1,600 options and six animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
 
@@ -8,7 +8,7 @@ A free mod menu for the PC version of the game, with about 1,600 options and six
 
 ## Download
 
-**[Download NoLimit_V8.2.2_ModMenu.zip](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/raw/main/NoLimit_V8.2.2_ModMenu.zip)** (43 MB). Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
+**[Download NoLimit_V8.2.3_ModMenu.zip](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/raw/main/NoLimit_V8.2.3_ModMenu.zip)** (43 MB). Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
 
 ## What you need
 
@@ -53,6 +53,14 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 
 The licence texts are in the zip. The menu's scripts are included as readable source code. Not affiliated with Rockstar Games or Take-Two Interactive.
 
+## What's new in V8.2.3
+
+- **Fill loot bag to $100,000:** Tyrone buys the bag and the money shows in BuckMe as a pending payment. Works with no bag too.
+- **Customize lists:** a press fits the part at once, the list no longer jumps to another part, and going left always ends on Stock.
+- **Coal Roll** is in Customize > Exhaust Flames on every car.
+- **Parking lot:** save it once and teleport back, next to the Tyrone rows.
+- **Stability fixes.**
+
 ## What's new in V8.2.2
 
 - **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
@@ -74,7 +82,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Weed Mode** has a green header of its own.
 - **Each look has its own text color**, and Weed Mode's falling leaves are bigger and drawn as real weed leaves.
 - **Garage:** Scooter Bros (your game save) and 10 banks of 10 menu slots (menu save only).
-- **Coal roll on any car**, tyre smoke that actually shows, and food and drinks that give health back.
+- **Coal roll on any car** (Customize > Exhaust Flames), tyre smoke that actually shows, and food and drinks that give health back.
 - **Fixed:** the clone of yourself is no longer invisible; stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
 
 | Color effects | | |
