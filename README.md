@@ -8,7 +8,7 @@ A free mod menu for the PC version of the game, with about 1,600 options and fou
 
 ## Download
 
-Get **NoLimit_V8.2.1_ModMenu.zip** from the [Releases](../../releases) page. Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
+**[Download NoLimit_V8.2.1_ModMenu.zip](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/raw/main/NoLimit_V8.2.1_ModMenu.zip)** (36 MB). Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
 
 ## What you need
 
