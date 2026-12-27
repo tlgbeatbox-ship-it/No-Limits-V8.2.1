@@ -22,7 +22,7 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 
 ## What's in it
 
-- **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
+- **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night Mode and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
 - **Favorites:** press Square on any option and it gets a gold star and shows up in Favorites, the first row of the Main Menu.
 - **Title shakes to the radio:** hardest with your own car radio, softer when a car drives by with music, still when nothing plays.
 - **Real beat (optional):** the Beat Listener listens to your PC sound, and the title jumps and flashes a new color on the actual bass hits of the song. The installer asks if you want it; it then starts by itself and only listens while the game runs.
@@ -32,9 +32,9 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 - **Body shape sliders** (37 of 40 work on PC) and head size.
 - **Memory & FPS page:** shows your real frame rate and tells you when to lower your graphics settings.
 
-| Weed Mode | Hood Mode | Purp Drank | Christmas | Vice Night |
+| Weed Mode | Hood Mode | Purp Drank | Christmas | Vice Night Mode |
 |---|---|---|---|---|
-| ![Weed Mode](showcase/01%20Weed%20Mode.png) | ![Hood Mode](showcase/06%20Hood%20Mode.png) | ![Purp Drank](showcase/09%20Purp%20Drank.png) | ![Christmas](showcase/11%20Christmas.png) | ![Vice Night](showcase/18%20Vice%20Night.png) |
+| ![Weed Mode](showcase/01%20Weed%20Mode.png) | ![Hood Mode](showcase/06%20Hood%20Mode.png) | ![Purp Drank](showcase/09%20Purp%20Drank.png) | ![Christmas](showcase/11%20Christmas.png) | ![Vice Night Mode](showcase/18%20Vice%20Night.png) |
 
 ## Good to know
 
@@ -57,7 +57,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 
 - **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
-- **Vice Night**, a fifth animated look, with two color presets.
+- **Vice Night Mode**, a fifth animated look, with two color presets.
 - **Idle scenes:** leave the menu alone for 15 seconds and the looks do their own thing.
 - **Menu sounds**, including a sound when you pick a look, a preset or any action.
 - **The title moves with the radio:** hardest with your own car radio, softer when a car drives by, still when the radio is off.
@@ -69,4 +69,4 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 
 | Color effects | | |
 |---|---|---|
-| ![Weed Mode](showcase/23%20Color%20effects%20-%20Weed%20Mode.png) | ![Purp Drank](showcase/24%20Color%20effects%20-%20Purp%20Drank.png) | ![Vice Night](showcase/25%20Color%20effects%20-%20Vice%20Night.png) |
+| ![Weed Mode](showcase/23%20Color%20effects%20-%20Weed%20Mode.png) | ![Purp Drank](showcase/24%20Color%20effects%20-%20Purp%20Drank.png) | ![Vice Night Mode](showcase/25%20Color%20effects%20-%20Vice%20Night.png) |
