@@ -64,6 +64,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Beat Listener (optional):** the title jumps and flashes on the real beat.
 - **16 new color effects** for any part of the menu: Neon sign, Sunset, Ocean, Gold shine, Ice, Toxic, Lava, Galaxy, Money, Candy, Kush, Chrome, Heartbeat, Glitch, Two color wave and Vice neon. On texts they run letter by letter.
 - **Weed Mode** has a green header of its own.
+- **Each look has its own text color**, and Weed Mode's falling leaves are bigger and drawn as real weed leaves.
 - **Fixed:** stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
 
 | Color effects | | |
