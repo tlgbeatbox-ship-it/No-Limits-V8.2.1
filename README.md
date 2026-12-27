@@ -1,4 +1,4 @@
-# No Limits V8.2.1 (PC Port) Beta
+# No Limits V8.2.2 (PC Port) Beta
 
 A free mod menu for the PC version of the game, with about 1,600 options and five animated looks. Posted by **Glockyespresso** (add me on Discord: Glockyespresso). Ported by MurdaMan.
 
@@ -8,7 +8,7 @@ A free mod menu for the PC version of the game, with about 1,600 options and fiv
 
 ## Download
 
-**[Download NoLimit_V8.2.1_ModMenu.zip](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/raw/main/NoLimit_V8.2.1_ModMenu.zip)** (36 MB). Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
+**[Download NoLimit_V8.2.2_ModMenu.zip](https://github.com/tlgbeatbox-ship-it/No-Limits-V8.2.1/raw/main/NoLimit_V8.2.2_ModMenu.zip)** (37 MB). Extract it, open the folder for your loader and run the installer. `read me.txt` in the zip has every step.
 
 ## What you need
 
@@ -25,7 +25,7 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 - **Five animated looks:** Purp Drank, Hood Mode, Weed Mode, Vice Night and Christmas, each with color presets. They react to how you use the menu and have idle scenes when you leave it alone.
 - **Favorites:** press Square on any option and it gets a gold star and shows up in Favorites, the first row of the Main Menu.
 - **Title shakes to the radio:** hardest with your own car radio, softer when a car drives by with music, still when nothing plays.
-- **Real beat (optional):** start the Beat Listener from the zip and the title jumps on the actual bass hits of the song.
+- **Real beat (optional):** the Beat Listener listens to your PC sound, and the title jumps and flashes a new color on the actual bass hits of the song. The installer asks if you want it; it then starts by itself and only listens while the game runs.
 - **Menu sounds:** a soft click, pop and chime as you move around (can be switched off). Every part of the menu can have its own color and effect.
 - **Player, outfits, vehicles, weapons, world, teleport, bodyguards, build mode** and more, in a Main Menu sorted into five groups.
 - **About 59,000 of the game's animations**, including the club dances.
@@ -52,3 +52,14 @@ Open and close with **R3 + D-pad Right** on a controller or **F9** on the keyboa
 - Place and landmark positions: GTADB.ORG and contributors (CC BY 4.0).
 
 The licence texts are in the zip. The menu's scripts are included as readable source code. Not affiliated with Rockstar Games or Take-Two Interactive.
+
+## What's new in V8.2.2
+
+- **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
+- **Hotkeys of your own** are now set with R1 on an option inside Favorites.
+- **Vice Night**, a fifth animated look, with two color presets.
+- **Idle scenes:** leave the menu alone for 15 seconds and the looks do their own thing.
+- **Menu sounds**, including a sound when you pick a look, a preset or any action.
+- **The title moves with the radio:** hardest with your own car radio, softer when a car drives by, still when the radio is off.
+- **Beat Listener (optional):** the title jumps and flashes on the real beat.
+- **Fixed:** menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
