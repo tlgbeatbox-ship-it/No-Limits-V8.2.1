@@ -57,7 +57,8 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 
 - **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
 - **Unlock relationship:** clears the story's lock on Jason and Lucia's relationship so it can be changed (needs the Beat Listener helper running).
-- **Pending money:** add or remove it in steps of $100,000.
+- **Crazy chaos:** everybody near you fights everybody else and the traffic goes reckless, with or without guns.
+- **Safehouse stash:** add or remove it in steps of $100,000.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
 - **Beach Mode**, a sixth animated look: sunbathers under umbrellas, a sail boat, gulls, a raft drifting through the header.
 
@@ -73,7 +74,7 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 - **Each look has its own text color**, and Weed Mode's falling leaves are bigger and drawn as real weed leaves.
 - **Garage:** Scooter Bros (your game save) and 10 banks of 10 menu slots (menu save only).
 - **Coal roll on any car**, tyre smoke that actually shows, and food and drinks that give health back.
-- **Fixed:** the clone of yourself is no longer invisible; wingsuit glide and air dash rewritten; stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
+- **Fixed:** the clone of yourself is no longer invisible; stability fixes; menu sounds no longer switch off for good after "Disable all mods"; the title no longer moves with the radio off.
 
 | Color effects | | |
 |---|---|---|
