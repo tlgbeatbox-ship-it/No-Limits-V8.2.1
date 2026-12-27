@@ -56,6 +56,8 @@ The licence texts are in the zip. The menu's scripts are included as readable so
 ## What's new in V8.2.2
 
 - **Favorites:** the first row of the Main Menu. Square on any option adds it (a gold star marks it), Square again takes it out.
+- **Unlock relationship:** clears the story's lock on Jason and Lucia's relationship so it can be changed (needs the Beat Listener helper running).
+- **Pending money:** add or remove it in steps of $100,000.
 - **Hotkeys of your own** are now set with R1 on an option inside Favorites.
 - **Beach Mode**, a sixth animated look: sunbathers under umbrellas, a sail boat, gulls, a raft drifting through the header.
 
